@@ -1,4 +1,4 @@
-[![HASEEB — One brain. Too many worlds.](identity.svg)](https://itshaseebakbar.github.io/)
+[![HASEEB — One brain. Too many worlds.](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/ed1f2b18795d32487b7a24f5d7801bd3d9ca1519/identity.svg)](https://itshaseebakbar.github.io/)
 
 <p align="center"><a href="https://itshaseebakbar.github.io/"><strong>Explore my world →</strong></a></p>
 
