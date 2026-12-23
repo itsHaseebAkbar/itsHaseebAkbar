@@ -1,30 +1,33 @@
-[![HASEEB — One brain. Too many worlds.](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/ed1f2b18795d32487b7a24f5d7801bd3d9ca1519/identity.svg)](https://itshaseebakbar.github.io/)
+![Haseeb public developer console — animated identity, four application showcases and GitHub activity snapshot](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/1f289c3eecb28e4a86217e555594432a5c3d9e1e/console.svg)
 
-<p align="center"><a href="https://itshaseebakbar.github.io/"><strong>Explore my world →</strong></a></p>
+<p align="center"><a href="https://itshaseebakbar.github.io/"><strong>./enter_portfolio</strong></a> &nbsp; · &nbsp; <a href="https://github.com/itsHaseebAkbar?tab=repositories"><strong>./repositories</strong></a> &nbsp; · &nbsp; <a href="https://github.com/itsHaseebAkbar#js-contribution-activity-description"><strong>./live_activity</strong></a></p>
 
-I explore ideas, question realities, build things, and get lost in the process. My work sits where economics, mathematics, technology and creativity intersect. Some questions become research. Others become software.
+> I explore ideas, question realities, build things, and get lost in the process. Some questions become research. Others become software.
 
-## Things you can use
+## `$ run ./modules`
 
-Open-source Windows applications that work locally. Download an executable and get straight to work—no Python or developer setup required.
+| Module | Function | Source | Windows |
+| :--- | :--- | :---: | :---: |
+| **Writing Studio** | Series, scripts, episodes and references | [Open ↗](https://github.com/itsHaseebAkbar/writing-studio) | [↓ EXE](https://github.com/itsHaseebAkbar/writing-studio/releases/latest/download/Writing-Studio.exe) |
+| **Research Desk** | Claims, evidence maps, citations and reports | [Open ↗](https://github.com/itsHaseebAkbar/research-desk) | [↓ EXE](https://github.com/itsHaseebAkbar/research-desk/releases/latest/download/Research-Desk.exe) |
+| **PDF Toolkit** | Preview, merge, split, rotate and reorder PDFs | [Open ↗](https://github.com/itsHaseebAkbar/pdf-toolkit) | [↓ EXE](https://github.com/itsHaseebAkbar/pdf-toolkit/releases/latest/download/PDF-Toolkit.exe) |
+| **Quick Capture** | Offline notes, links and fleeting ideas | [Open ↗](https://github.com/itsHaseebAkbar/quick-capture) | [↓ EXE](https://github.com/itsHaseebAkbar/quick-capture/releases/latest/download/Quick-Capture.exe) |
 
-| Project | What it does | Get it |
-| :--- | :--- | :---: |
-| **[Writing Studio](https://github.com/itsHaseebAkbar/writing-studio)** | Organize series, scripts, episodes and references. | [↓ EXE](https://github.com/itsHaseebAkbar/writing-studio/releases/latest/download/Writing-Studio.exe) |
-| **[Research Desk](https://github.com/itsHaseebAkbar/research-desk)** | Connect claims to evidence, annotate sources and export citations. | [↓ EXE](https://github.com/itsHaseebAkbar/research-desk/releases/latest/download/Research-Desk.exe) |
-| **[PDF Toolkit](https://github.com/itsHaseebAkbar/pdf-toolkit)** | Preview, merge, split, rotate and reorganize PDF pages offline. | [↓ EXE](https://github.com/itsHaseebAkbar/pdf-toolkit/releases/latest/download/PDF-Toolkit.exe) |
-| **[Quick Capture](https://github.com/itsHaseebAkbar/quick-capture)** | Catch notes and links before the idea disappears. | [↓ EXE](https://github.com/itsHaseebAkbar/quick-capture/releases/latest/download/Quick-Capture.exe) |
+**Local-first · MIT-0 for original code · Windows x64 · No Python required.** Third-party notices remain applicable. The animated module illustrations depict capabilities, not screenshots.
 
-These four projects are released under **MIT-0** for the original code. Use, study, modify, and make them your own. Third-party notices remain applicable.
+## `$ cat ./interests`
 
-## Beyond the code
+`economics` · `mathematics` · `software` · `research` · `gaming` · `design` · `storytelling`
 
-- **Economics & research:** asking what the numbers reveal and what they leave out.
-- **Technology & mathematics:** exploring systems, patterns, and the possibilities behind them.
-- **Design & storytelling:** turning complexity into something people can experience.
+## `$ ls ./experiments`
 
-Other experiments: [Android resolution & DPI](https://github.com/itsHaseebAkbar/Android-resoulation-and-dpi-changer) · [Internet Downloader](https://github.com/itsHaseebAkbar/Internet-Downloader) · [Portfolio source](https://github.com/itsHaseebAkbar/itsHaseebAkbar.github.io)
+- [Portfolio](https://itshaseebakbar.github.io/) · [Source](https://github.com/itsHaseebAkbar/itsHaseebAkbar.github.io)
+- [Android Resolution & DPI Changer](https://github.com/itsHaseebAkbar/Android-resoulation-and-dpi-changer)
+- [Internet Downloader](https://github.com/itsHaseebAkbar/Internet-Downloader)
+- [Claw Code](https://github.com/itsHaseebAkbar/claw-code) · fork
 
----
+## `$ git log`
+
+The console contains a real dated snapshot of the GitHub contribution calendar. For current commits, contributions, repositories and full history, open the [live activity feed](https://github.com/itsHaseebAkbar#js-contribution-activity-description) below.
 
 <p align="center"><em>Curiosity is the only constant.</em></p>
