@@ -1,19 +1,25 @@
 ![Haseeb public developer console — animated identity, four application showcases and GitHub activity snapshot](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/1f289c3eecb28e4a86217e555594432a5c3d9e1e/console.svg)
 
-<p align="center"><a href="https://itshaseebakbar.github.io/"><strong>./enter_portfolio</strong></a> &nbsp; · &nbsp; <a href="https://github.com/itsHaseebAkbar?tab=repositories"><strong>./repositories</strong></a> &nbsp; · &nbsp; <a href="https://github.com/itsHaseebAkbar#js-contribution-activity-description"><strong>./live_activity</strong></a></p>
+<p align="center">
+  <a href="https://itshaseebakbar.github.io/"><img src="https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/nav-portfolio.svg" alt="Explore Haseeb’s portfolio" width="160" height="46"></a>
+  <a href="https://github.com/itsHaseebAkbar?tab=repositories"><img src="https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/nav-repositories.svg" alt="Browse Haseeb’s repositories" width="160" height="46"></a>
+  <a href="https://github.com/itsHaseebAkbar#js-contribution-activity-description"><img src="https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/nav-activity.svg" alt="Open live GitHub contribution activity" width="160" height="46"></a>
+  <a href="https://itshaseebakbar.github.io/zeroscript/"><img src="https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/nav-zeroscript.svg" alt="Visit the official ZeroScript website" width="160" height="46"></a>
+</p>
 
 > I explore ideas, question realities, build things, and get lost in the process. Some questions become research. Others become software.
 
 ## `$ run ./modules`
 
-| Module | Function | Source | Windows |
-| :--- | :--- | :---: | :---: |
-| **Writing Studio** | Series, scripts, episodes and references | [Open ↗](https://github.com/itsHaseebAkbar/writing-studio) | [↓ EXE](https://github.com/itsHaseebAkbar/writing-studio/releases/latest/download/Writing-Studio.exe) |
-| **Research Desk** | Claims, evidence maps, citations and reports | [Open ↗](https://github.com/itsHaseebAkbar/research-desk) | [↓ EXE](https://github.com/itsHaseebAkbar/research-desk/releases/latest/download/Research-Desk.exe) |
-| **PDF Toolkit** | Preview, merge, split, rotate and reorder PDFs | [Open ↗](https://github.com/itsHaseebAkbar/pdf-toolkit) | [↓ EXE](https://github.com/itsHaseebAkbar/pdf-toolkit/releases/latest/download/PDF-Toolkit.exe) |
-| **Quick Capture** | Offline notes, links and fleeting ideas | [Open ↗](https://github.com/itsHaseebAkbar/quick-capture) | [↓ EXE](https://github.com/itsHaseebAkbar/quick-capture/releases/latest/download/Quick-Capture.exe) |
+| Module / source | Function | Access |
+| :--- | :--- | :---: |
+| [![ZeroScript source](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/module-zeroscript.svg)](https://github.com/itsHaseebAkbar/zeroscript) | Visual website editor, free canvas, responsive layouts and portable exports | [![View ZeroScript website](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/get-site.svg)](https://itshaseebakbar.github.io/zeroscript/) |
+| [![Writing Studio source](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/module-writing-studio.svg)](https://github.com/itsHaseebAkbar/writing-studio) | Series, scripts, episodes and references | [![Download Writing Studio for Windows](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/get-exe.svg)](https://github.com/itsHaseebAkbar/writing-studio/releases/latest/download/Writing-Studio.exe) |
+| [![Research Desk source](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/module-research-desk.svg)](https://github.com/itsHaseebAkbar/research-desk) | Claims, evidence maps, citations and reports | [![Download Research Desk for Windows](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/get-exe.svg)](https://github.com/itsHaseebAkbar/research-desk/releases/latest/download/Research-Desk.exe) |
+| [![PDF Toolkit source](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/module-pdf-toolkit.svg)](https://github.com/itsHaseebAkbar/pdf-toolkit) | Preview, merge, split, rotate and reorder PDFs | [![Download PDF Toolkit for Windows](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/get-exe.svg)](https://github.com/itsHaseebAkbar/pdf-toolkit/releases/latest/download/PDF-Toolkit.exe) |
+| [![Quick Capture source](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/module-quick-capture.svg)](https://github.com/itsHaseebAkbar/quick-capture) | Offline notes, links and fleeting ideas | [![Download Quick Capture for Windows](https://raw.githubusercontent.com/itsHaseebAkbar/itsHaseebAkbar/main/links/get-exe.svg)](https://github.com/itsHaseebAkbar/quick-capture/releases/latest/download/Quick-Capture.exe) |
 
-**Local-first · MIT-0 for original code · Windows x64 · No Python required.** Third-party notices remain applicable. The animated module illustrations depict capabilities, not screenshots.
+**Local-first · MIT-0 for original code.** The four desktop tools provide Windows x64 EXEs without Python; ZeroScript runs locally with XAMPP. Third-party notices remain applicable. The animated module illustrations depict capabilities, not screenshots. [See real ZeroScript editor screenshots](https://itshaseebakbar.github.io/zeroscript/#showcase).
 
 ## `$ cat ./interests`
 
